@@ -1,0 +1,26 @@
+KIMUKATSU Static Archive v01 - Capture Audit
+HAR entries: 304
+First-party unique paths with saved response bodies: 102
+HTML pages: 8
+
+Saved first-party MIME counts:
+  application/javascript: 24
+  image/jpeg: 1
+  image/png: 3
+  image/webp: 37
+  text/css: 29
+  text/html: 8
+
+Captured HTML pages:
+  2024-greenonionbeef/index.html | title=2024 冬限定 ‧ 台灣の極上旨味《葱塩千層牛》 | rewritten refs=21
+  2025-white-day/index.html | title=2025 白色情人節，晴木千層豬排《專薯於你》甜蜜獻禮！消費滿額送脆薯 | rewritten refs=21
+  2025mid-autumn-yuzu/index.html | title=《晴木千層豬排》2025 中秋限定柚惑優惠，享受日式柚香風味 | rewritten refs=21
+  2026-margherita/index.html | title=春季限定！「瑪格麗特千層豬排」新登場，打卡加贈會員點數 500 點 | rewritten refs=21
+  2027-new-year-menu/index.html | title=2027春節菜單 - 晴木千層豬排 キムカツ | rewritten refs=21
+  about-kimukatsu/index.html | title=晴木千層豬排Kimukatsuキムカツ｜關於品牌 | rewritten refs=21
+  index.html | title=晴木千層豬排Kimukatsuキムカツ｜日本千層豬排始祖 | rewritten refs=33
+  news/index.html | title=最新消息｜晴木千層豬排Kimukatsu｜台中三井 | rewritten refs=36
+
+CSS local URL rewrites: 18
+
+Requested first-party paths without a saved response body:
